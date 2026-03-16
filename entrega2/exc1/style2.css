@@ -1,0 +1,95 @@
+:root {
+        --code-bg: #1e1e1e;
+        --code-color: #00ff88;
+    }
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        padding: 20px;
+        scroll-behavior: smooth;
+        line-height: 1.6;
+    }
+    header {
+        text-align: center;
+        margin-bottom: 40px;
+    }
+    section {
+        background: white;
+        padding: 25px;
+        margin-bottom: 40px;
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    }
+    h2 {
+        border-bottom: 2px solid #eee;
+        padding-bottom: 10px;
+        margin-top: 0;
+        color: #333;
+    }
+    .controls-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+        gap: 12px;
+        margin-bottom: 18px;
+    }
+    .control-item {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        padding: 8px;
+        background: #fafafa;
+        border-radius: 4px;
+    }
+    label {
+        font-size: 13px;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+    input[type="text"], input[type="url"], select {
+        width: 100%;
+        padding: 6px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        box-sizing: border-box;
+    }
+    input[type="range"] { width: 100%; }
+    input[type="color"] { height:34px; width:60px; padding:0; border:none; }
+    .preview {
+        margin-top: 12px;
+        padding: 20px;
+        border: 2px dashed #bbb;
+        background: #fff;
+        min-height: 100px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: auto;
+    }
+    .code {
+        background: var(--code-bg);
+        color: var(--code-color);
+        padding: 12px;
+        white-space: pre;
+        font-family: 'Courier New', monospace;
+        margin-top: 12px;
+        border-radius: 4px;
+        font-size: 13px;
+        border-left: 5px solid #00ff88;
+        max-height: 280px;
+        overflow:auto;
+    }
+    .row { display: flex; gap: 10px; align-items: center; }
+    .small { font-size: 11px; color: #666; font-weight: normal; }
+
+
+    #navPreview { width: 100%; padding: 10px; border-radius:6px; }
+    #navPreview a { margin-right: 15px; text-decoration: none; padding: 6px 8px; border-radius:4px; display:inline-block; }
+    .box { width: 150px; height: 150px; background: lightgray; display: flex; align-items: center; justify-content: center; border-radius:6px; }
+    .textPreview { width: 100%; max-width: 900px; }
+    .divPreview { width: 100%; min-height: 120px; background: #f9f9f9; border: 1px solid #ddd; padding: 10px; border-radius:6px; display:flex; gap:10px; align-items:center; justify-content:center; flex-wrap:wrap; }
+    .divPreview > div { background: #007bff; color: white; padding: 12px; border-radius: 4px; text-align: center; min-width:40px; }
+    table#tblPreview { width: 100%; border-collapse: separate; border-spacing: 4px; border-radius:6px; overflow:hidden; }
+    table#tblPreview th, table#tblPreview td { padding: 8px; border: 1px solid #ccc; background:white; }
+    ul,ol { padding-left:40px; }
